@@ -1,0 +1,10 @@
+dropout: 0
+input_dim: 20
+input_dropout: 0
+lr: 0.0005
+max_iters: 85
+model_dim: 256
+num_classes: 1
+num_heads: 2
+num_layers: 2
+warmup: 100
